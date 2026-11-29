@@ -15,7 +15,7 @@
             "id": 140687430,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T08:38:15Z",
+            "last_commit": "2026-11-28T21:00:50Z",
             "open_issues": 722,
             "owner": "dcloudio",
             "repo": "uni-app",
@@ -55,7 +55,7 @@
             "id": 140687430,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T08:38:15Z",
+            "last_commit": "2026-11-28T21:00:50Z",
             "open_issues": 722,
             "owner": "dcloudio",
             "repo": "uni-app",
@@ -354,7 +354,7 @@
             "open_issues": 10,
             "owner": "weapp-tailwindcss",
             "repo": "weapp-tailwindcss",
-            "stars": 1864,
+            "stars": 1865,
             "topics": [
               "mini",
               "mp",
@@ -587,7 +587,7 @@
             "id": 512084590,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:18:39Z",
+            "last_commit": "2026-11-29T01:23:12Z",
             "open_issues": 10,
             "owner": "ijry",
             "repo": "uview-plus",
@@ -678,7 +678,7 @@
             "open_issues": 59,
             "owner": "wot-ui",
             "repo": "wot-ui",
-            "stars": 460,
+            "stars": 461,
             "topics": [
               "uni-app"
             ]
@@ -809,7 +809,7 @@
             "open_issues": 10,
             "owner": "weapp-tailwindcss",
             "repo": "weapp-tailwindcss",
-            "stars": 1864,
+            "stars": 1865,
             "topics": [
               "mini",
               "mp",
@@ -1197,7 +1197,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:27:24.843Z",
+    "last_updated": "2026-11-29T12:41:16.130Z",
     "original_repository_info": {
       "archived": false,
       "description": "多端统一开发框架 uni-app 优秀学习资源汇总",
