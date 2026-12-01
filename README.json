@@ -15,11 +15,11 @@
             "id": 140687430,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T13:32:38Z",
-            "open_issues": 726,
+            "last_commit": "2026-12-01T21:01:25Z",
+            "open_issues": 725,
             "owner": "dcloudio",
             "repo": "uni-app",
-            "stars": 41705,
+            "stars": 41703,
             "topics": [
               "android",
               "cross-platform",
@@ -55,11 +55,11 @@
             "id": 140687430,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T13:32:38Z",
-            "open_issues": 726,
+            "last_commit": "2026-12-01T21:01:25Z",
+            "open_issues": 725,
             "owner": "dcloudio",
             "repo": "uni-app",
-            "stars": 41705,
+            "stars": 41703,
             "topics": [
               "android",
               "cross-platform",
@@ -216,7 +216,7 @@
             "language": "Vue",
             "license": "MIT",
             "last_commit": "2026-11-09T07:12:55Z",
-            "open_issues": 89,
+            "open_issues": 90,
             "owner": "feige996",
             "repo": "unibest",
             "stars": 2333,
@@ -350,8 +350,8 @@
             "id": 448897619,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T04:13:42Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-01T15:08:16Z",
+            "open_issues": 9,
             "owner": "weapp-tailwindcss",
             "repo": "weapp-tailwindcss",
             "stars": 1865,
@@ -442,7 +442,7 @@
             "open_issues": 0,
             "owner": "uni-helper",
             "repo": "unocss-preset-uni",
-            "stars": 130,
+            "stars": 129,
             "topics": []
           },
           "first_seen": "2026-08-28T15:41:39.904Z"
@@ -463,7 +463,7 @@
             "open_issues": 2,
             "owner": "uni-helper",
             "repo": "uni-network",
-            "stars": 128,
+            "stars": 127,
             "topics": []
           },
           "first_seen": "2026-08-28T15:41:39.904Z"
@@ -618,7 +618,7 @@
             "open_issues": 22,
             "owner": "anyup",
             "repo": "uView-Pro",
-            "stars": 575,
+            "stars": 576,
             "topics": [
               "components",
               "composition-api",
@@ -675,10 +675,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-30T12:52:52Z",
-            "open_issues": 60,
+            "open_issues": 59,
             "owner": "wot-ui",
             "repo": "wot-ui",
-            "stars": 464,
+            "stars": 466,
             "topics": [
               "uni-app"
             ]
@@ -726,7 +726,7 @@
             "id": 1038466784,
             "language": "Vue",
             "license": null,
-            "last_commit": "2026-11-22T08:29:50Z",
+            "last_commit": "2026-12-01T06:04:26Z",
             "open_issues": 0,
             "owner": "MrGao-hy",
             "repo": "hy-design-uni",
@@ -805,8 +805,8 @@
             "id": 448897619,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T04:13:42Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-01T15:08:16Z",
+            "open_issues": 9,
             "owner": "weapp-tailwindcss",
             "repo": "weapp-tailwindcss",
             "stars": 1865,
@@ -867,7 +867,7 @@
             "id": 567672656,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-18T02:20:09Z",
+            "last_commit": "2026-12-01T14:25:57Z",
             "open_issues": 0,
             "owner": "uni-helper",
             "repo": "vite-plugin-uni-layouts",
@@ -1197,7 +1197,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T14:34:18.258Z",
+    "last_updated": "2026-12-01T21:58:59.719Z",
     "original_repository_info": {
       "archived": false,
       "description": "多端统一开发框架 uni-app 优秀学习资源汇总",
